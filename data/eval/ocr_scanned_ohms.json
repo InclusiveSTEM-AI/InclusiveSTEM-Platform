@@ -1,0 +1,7 @@
+[
+  {
+    "pdf": "..\\data\\eval\\ocr_scanned_ohms.pdf",
+    "page": 1,
+    "truth": "Ohm's Law\nOhm's Law states that current through a conductor is proportional to voltage.\nV = I * R\nVoltage (V) | Current (A) | Resistance (ohm)\n2 | 0.2 | 10\n4 | 0.4 | 10\n6 | 0.6 | 10\nFigure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data:\n(2,0.2),(4,0.4),(6,0.6)\nFigure 2: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter\n"
+  }
+]

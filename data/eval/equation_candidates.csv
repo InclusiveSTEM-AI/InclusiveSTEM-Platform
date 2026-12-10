@@ -1,0 +1,32 @@
+﻿id,page,source,predicted
+b2d8f5-p2-e15,2,t at t = 4 s,t at t = 4 s 
+b2d8f5-p2-e42,2,value of t1=  t,value of t1=  t 
+b2d8f5-p3-e59,3,"corresponding values of x, i.e. x (t1) = 0.08 t1","corresponding values of x, i.e. x (t1) = 0.08 t1 "
+b2d8f5-p3-e61,3,and x (t2) = 0.08 t2,and x (t2) = 0.08 t2 
+b2d8f5-p3-e64,3,"t = 4.0 s, i.e. the value of  dx","t = 4.0 s, i.e. the value of  dx "
+b2d8f5-p3-e65,3,dt at t = 4.0 s. In this,dt at t = 4.0 s. In this 
+b2d8f5-p3-e72,3,"where  a = 8.5 m, b = 2.5 m s–2 and t is measured in seconds. What is its velocity at t = 0 s and t = 2.0 s. What is the average velocity between t = 2.0 s and t = 4.0 s ?","where  a = 8.5 m, b = 2.5 m s–2 and t is measured in seconds. What is its velocity at t = 0 s and t = 2.0 s. What is the average velocity between t = 2.0 s and t = 4.0 s ? "
+b2d8f5-p3-e75,3,"At   t = 0 s,      v = 0 m s–1   and at   t = 2.0 s, v = 10 m s-1 .","At   t = 0 s,      v = 0 m s–1   and at   t = 2.0 s, v = 10 m s-1 . "
+b2d8f5-p5-e112,5,The v-t curve is,The v-t curve is 
+b2d8f5-p5-e113,5,a straight line parallel to the time axis and the area under it between t = 0 and t = T, a straight line parallel to the time axis and the area under it between t = 0 and t = T 
+b2d8f5-p6-e178,6,x   =,      x   =  
+b2d8f5-p6-e194,6,"Now  vo = + 20 m s–1,","Now  vo = + 20 m s–1, "
+b2d8f5-p6-e195,6,"a  =  – g = –10 m s–2,    v  =  0 m s–1","   a  =  – g = –10 m s–2,    v  =  0 m s–1 "
+b2d8f5-p6-e198,6,0 = (20)2 + 2(–10)(y – y0),0 = (20)2 + 2(–10)(y – y0) 
+b2d8f5-p7-e206,7,v  =  vo +  at,                  v  =  vo +  at 
+b2d8f5-p7-e207,7,"0 = 20  – 10t1 Or,            t1 = 2 s","0 = 20  – 10t1 Or,            t1 = 2 s "
+b2d8f5-p7-e210,7,"We have, y0 = 45 m, y = 0, v0 = 0, a = – g  = –10 m s–2","We have, y0 = 45 m, y = 0, v0 = 0, a = – g  = –10 m s–2 "
+b2d8f5-p7-e211,7,0  =  45 + (½) (–10) t2,   0  =  45 + (½) (–10) t2 
+b2d8f5-p7-e213,7,"Solving, we get t2 = 3 s","Solving, we get t2 = 3 s "
+b2d8f5-p7-e217,7,"Now y0  =  25 m        y = 0 m vo = 20 m s-1, a  = –10m s–2, t  =  ?","Now y0  =  25 m        y = 0 m vo = 20 m s-1, a  = –10m s–2, t  =  ? "
+b2d8f5-p7-e218,7,0 = 25  +20 t  + (½)  (-10) t2,0 = 25  +20 t  + (½)  (-10) t2 
+b2d8f5-p7-e221,7,t = 5s,t = 5s 
+b2d8f5-p7-e227,7,a = – g  = – 9.8 m s–2,a = – g  = – 9.8 m s–2 
+b2d8f5-p7-e228,7,"The object is released from rest at y = 0. Therefore, v0 = 0 and the equations of motion become:","The object is released from rest at y = 0. Therefore, v0 = 0 and the equations of motion become: "
+b2d8f5-p7-e229,7,v =  0 – g t       = –9.8 t      m s–1,v =  0 – g t       = –9.8 t      m s–1 
+b2d8f5-p7-e230,7,y =  0 – ½  g t2   = –4.9 t 2    m v2 = 0 – 2 g y     = –19.6 y   m2 s–2,y =  0 – ½  g t2   = –4.9 t 2    m v2 = 0 – 2 g y     = –19.6 y   m2 s–2 
+b2d8f5-p10-e288,10,v = v0 +  at,        v = v0 +  at 
+2c7f6c-p4-e57,4,τ = m × B (5.2) In magnitude τ = mB sinθ Here τ  is restoring torque and θ is the angle between m and B.,τ = m \times  B (5.2) In magnitude τ = mB sinθ Here τ  is restoring torque and θ is the angle between m and B. 
+2c7f6c-p11-e195,11,= m0 mr H,= m0 mr H 
+2c7f6c-p12-e208,12,B = µr µ0 H    = 400 × 4π ×10–7 (N/A2) × 2 × 103 (A/m)    = 1.0 T (c) Magnetisation is given by,B = µr µ0 H    = 400 \times  4π \times 10–7 (N/A2) \times  2 \times  103 (A/m)    = 1.0 T (c) Magnetisation is given by 
+2c7f6c-p12-e209,12,M = (B– µ0 H)/ µ0     = (µr µ0 H–µ0 H)/µ0 = (µr – 1)H = 399 × H      ≅ 8 × 105 A/m (d) The magnetising current IM is the additional current that needs,M = (B– µ0 H)/ µ0     = (µr µ0 H–µ0 H)/µ0 = (µr – 1)H = 399 \times  H      ≅ 8 \times  105 A/m (d) The magnetising current IM is the additional current that needs 

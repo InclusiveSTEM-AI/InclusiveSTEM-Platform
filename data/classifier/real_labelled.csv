@@ -1,0 +1,101 @@
+﻿source_text,content_type,document_id,synthetic
+The Cell,text,biology_cell,true
+The nucleus stores genetic material inside the cell.,text,biology_cell,true
+"Figure 1: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,biology_cell,true
+Water formation,text,chemistry_reaction,true
+Hydrogen reacts with oxygen to form water.,text,chemistry_reaction,true
+2H2 + O2 = 2H2O,equation,chemistry_reaction,true
+"Figure 1: Diagram of a water molecule. Labels: oxygen, hydrogen, hydrogen",diagram,chemistry_reaction,true
+Linear Search,text,cs_algorithm,true
+The algorithm checks each item in a loop until the target is found.,text,cs_algorithm,true
+"Figure 1: Diagram of a flowchart. Labels: start, compare, found, end",diagram,cs_algorithm,true
+Pythagorean Theorem,text,mathematics_geometry,true
+In a right triangle the squares of the legs sum to the square of the hypotenuse.,text,mathematics_geometry,true
+a^2 + b^2 = c^2,equation,mathematics_geometry,true
+"Figure 1: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,mathematics_geometry,true
+Ohm's Law,text,physics_ohms_law,true
+Ohm's Law states that current through a conductor is proportional to voltage.,text,physics_ohms_law,true
+V = I * R,equation,physics_ohms_law,true
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,physics_ohms_law,true
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data:
+(2,0.2),(4,0.4),(6,0.6)",graph,physics_ohms_law,true
+"Figure 2: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,physics_ohms_law,true
+Scientific Method,text,science_method,true
+A hypothesis is tested with an experiment and revised.,text,science_method,true
+"Figure 1: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data:
+(1,2),(5,6),(10,12)",graph,science_method,true
+Human Digestive System,text,human_digestive_system,true
+"The digestive system breaks down food into small nutrients that the body can absorb and use
+for energy.",text,human_digestive_system,true
+"1. Food is chewed in the mouth and mixed with saliva.
+2. The food travels down the food pipe to the stomach.
+3. The stomach breaks the food down further using acid.
+4. Nutrients are absorbed in the small intestine.
+5. Water is absorbed and waste is removed by the large intestine.",text,human_digestive_system,true
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down with acid
+Small intestine | Absorbs nutrients
+Large intestine | Absorbs water",table,human_digestive_system,true
+"Figure 1: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small
+intestine, large intestine",diagram,human_digestive_system,true
+Photosynthesis,text,photosynthesis,true
+"Photosynthesis is the process by which green plants make their own food using sunlight, water
+and carbon dioxide.",text,photosynthesis,true
+Chlorophyll is a green pigment in the leaves that absorbs sunlight so it can be used as energy.,text,photosynthesis,true
+"1. The leaves absorb sunlight using chlorophyll.
+2. The roots absorb water from the soil.
+3. The leaves take in carbon dioxide from the air.
+4. Light energy is used to combine water and carbon dioxide.
+5. Glucose is produced as food for the plant.
+6. Oxygen is released into the air.",text,photosynthesis,true
+6CO2 + 6H2O = C6H12O6 + 6O2,equation,photosynthesis,true
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,photosynthesis,true
+"Figure 1: Graph of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen
+(units); data: (2,4),(4,8),(6,12)",graph,photosynthesis,true
+"Figure 2: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water,
+glucose, oxygen",diagram,photosynthesis,true
+Computer Networks,text,computer_networks,true
+"A computer network is a group of computers that are connected together so they can share
+data and resources.",text,computer_networks,true
+A LAN is a network that connects computers in a small area such as a single building.,text,computer_networks,true
+"Type | Coverage
+LAN | A small area such as a building
+MAN | A city
+WAN | A large geographical area",table,computer_networks,true
+"Figure 1: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,computer_networks,true
+Operating Systems,text,operating_systems,true
+"An operating system is software that manages the hardware of a computer and lets other
+programs run.",text,operating_systems,true
+A process is a program that is currently running on the computer.,text,operating_systems,true
+"Task | Handled by the operating system
+Memory | Decides which program uses memory
+Storage | Reads and writes files
+Devices | Controls the keyboard and screen",table,operating_systems,true
+"Figure 1: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,operating_systems,true
+Matrix Basics,text,matrix_basics,true
+A matrix is a rectangular arrangement of numbers in rows and columns.,text,matrix_basics,true
+The size of a matrix is written as rows by columns.,text,matrix_basics,true
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,matrix_basics,true
+"Figure 1: Diagram of a 2 by 2 matrix. Labels: row 1, row 2, column 1, column 2",diagram,matrix_basics,true
+Probability Basics,text,probability_basics,true
+Probability is a measure of how likely an event is to happen. It is a number between 0 and 1.,text,probability_basics,true
+P = f / n,equation,probability_basics,true
+Here f is the number of favourable outcomes and n is the total number of outcomes.,text,probability_basics,true
+"Event | Probability
+Getting heads on a coin | 0.5
+Rolling a six on a die | 0.17
+Drawing an ace from cards | 0.08",table,probability_basics,true
+"Example: A fair coin has two sides. The probability of getting heads is 1 divided by 2, which is
+0.5.",text,probability_basics,true
+"Figure 1: Graph of Probability vs Number of Favourable Outcomes. x-axis: Favourable
+outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,probability_basics,true

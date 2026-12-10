@@ -1,0 +1,9 @@
+# Optional AI components. Install only what your hardware can run (python backend/tools/check_hardware.py).
+# Each one is detected at runtime; when missing, the app shows its status and a fallback.
+faiss-cpu>=1.8                 # vector index (numpy cosine search is used without it)
+sentence-transformers>=3.0     # semantic embeddings, e.g. EMBEDDING_MODEL=BAAI/bge-small-en-v1.5   (pulls in PyTorch, ~2 GB)
+faster-whisper>=1.0            # speech-to-text, STT_MODEL=base.en                                    (model downloads on first use)
+paddlepaddle                   # PaddleOCR engine, OCR_ENGINE=paddleocr                               (model downloads on first use)
+paddleocr
+# Piper (text-to-speech) is a standalone program, not a pip package: see docs/setup.md
+# Vision-language and text models run in a separate local server (Ollama, llama.cpp or vLLM): see docs/ai-models.md

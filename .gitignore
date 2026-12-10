@@ -1,0 +1,45 @@
+node_modules
+venv
+.env
+__pycache__
+outputs/*.json
+dist
+data/*.db
+data/uploads/
+data/vectors/
+data/audio/
+data/.secret_key
+data/runtime_settings.json
+.pytest_cache/
+frontend/coverage/
+*.egg-info/
+# Python cache and testing
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files
+.env.*
+!.env.example
+
+# Frontend build files
+frontend/build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+data/classifier/pdfs/
+data/classifier/classification_candidates.csv
+data/classifier/classification_eval.csv
+data/classifier/new_elements.csv
+
+backend/learn.py.bak
+backend/pipeline_before_superscript_fix.py
+backend/process_section.txt
+frontend/{
+data/eval/graphs.json
+data/eval/classification.json

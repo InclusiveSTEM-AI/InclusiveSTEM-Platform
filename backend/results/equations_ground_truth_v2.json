@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "group": "equations",
+      "metric": "recognition_accuracy",
+      "value": 0.05,
+      "n": 20,
+      "dataset": "equations_ground_truth.json",
+      "notes": "exact match after normalisation"
+    },
+    {
+      "group": "equations",
+      "metric": "symbolic_correctness",
+      "value": 0.65,
+      "n": 20,
+      "dataset": "equations_ground_truth.json",
+      "notes": "SymPy equivalence of solutions"
+    },
+    {
+      "group": "equations",
+      "metric": "parse_success_rate",
+      "value": 0.85,
+      "n": 20,
+      "dataset": "equations_ground_truth.json",
+      "notes": ""
+    }
+  ]
+}

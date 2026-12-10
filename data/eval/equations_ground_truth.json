@@ -1,0 +1,82 @@
+[
+  {
+    "truth": "x(t1) = 0.08*t1^3",
+    "predicted": "x (t1) = 0.08 t1^3"
+  },
+  {
+    "truth": "x(t2) = 0.08*t2^3",
+    "predicted": "x (t2) = 0.08 t2^3"
+  },
+  {
+    "truth": "0 = (20)^2 + 2*(-10)*(y-y0)",
+    "predicted": "0 = (20)^2 + 2(-10)(y - y0)"
+  },
+  {
+    "truth": "v = v0 + a*t",
+    "predicted": "v = vo + at"
+  },
+  {
+    "truth": "0 = 20 - 10*t1",
+    "predicted": "0 = 20 - 10t1"
+  },
+  {
+    "truth": "0 = 45 + (1/2)*(-10)*t2^2",
+    "predicted": "0 = 45 + (1/2) (-10) t2"
+  },
+  {
+    "truth": "0 = 25 + 20*t + (1/2)*(-10)*t^2",
+    "predicted": "0 = 25 +20 t + (1/2) (-10) t2"
+  },
+  {
+    "truth": "v = -g*t",
+    "predicted": "v = 0 - g t"
+  },
+  {
+    "truth": "y = -(1/2)*g*t^2",
+    "predicted": "y = 0 - 1/2 g t2"
+  },
+  {
+    "truth": "v^2 = v0^2 + 2*a*(x-x0)",
+    "predicted": "v^2 = v0^2 + 2a(x-x0)"
+  },
+  {
+    "truth": "B_m = mu0*mu_r*H",
+    "predicted": "B_m = mu0 mu_r H"
+  },
+  {
+    "truth": "H = B_m/(mu0*mu_r)",
+    "predicted": "H = B_m/(mu0 mu_r)"
+  },
+  {
+    "truth": "B_m = mu0*H + M",
+    "predicted": "B_m = mu0H + M"
+  },
+  {
+    "truth": "M = chi_m*H",
+    "predicted": "M = chi_m H"
+  },
+  {
+    "truth": "B_m = mu0*(1+chi_m)*H",
+    "predicted": "B_m = mu0(1+chi_m)H"
+  },
+  {
+    "truth": "mu_r = 1+chi_m",
+    "predicted": "mu_r = 1 + chi_m"
+  },
+  {
+    "truth": "B = mu_r*mu0*H",
+    "predicted": "B = mu_r mu0 H"
+  },
+  {
+    "truth": "B = 400*4*pi*10^-7*2*10^3",
+    "predicted": "B = 400 x 4pi x 10^-7 x 2 x 10^3"
+  },
+  {
+    "truth": "M = (B-mu0*H)/mu0",
+    "predicted": "M = (B-mu0H)/mu0"
+  },
+  {
+    "truth": "M = (mu_r-1)*H",
+    "predicted": "M = (mu_r-1)H"
+  }
+]

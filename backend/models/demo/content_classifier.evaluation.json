@@ -1,0 +1,192 @@
+{
+  "trained_at": "2026-10-20T07:28:42+00:00",
+  "dataset": "synthetic",
+  "synthetic": true,
+  "counts": {
+    "text": 60,
+    "equation": 60,
+    "graph": 60,
+    "table": 60,
+    "diagram": 60
+  },
+  "split": {
+    "train": 210,
+    "validation": 45,
+    "test": 45,
+    "strategy": "group-aware (document ids kept in one split)"
+  },
+  "xgboost": {
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "text": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "equation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "table": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "graph": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "diagram": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "text",
+      "equation",
+      "table",
+      "graph",
+      "diagram"
+    ],
+    "confusion_matrix_note": "Rows are true labels and columns are predicted labels, in the listed order."
+  },
+  "rule_baseline": {
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "text": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "equation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "table": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "graph": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "diagram": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "text",
+      "equation",
+      "table",
+      "graph",
+      "diagram"
+    ],
+    "confusion_matrix_note": "Rows are true labels and columns are predicted labels, in the listed order."
+  },
+  "comparison": {
+    "macro_f1_delta_ml_minus_baseline": 0.0,
+    "conclusion": "XGBoost and the rule baseline were within 0.02 macro F1 on this held-out set."
+  },
+  "warnings": [
+    "Trained on synthetic templates. NOT valid evidence of real-world performance."
+  ],
+  "per_class_warning": "Low support means per-class metrics are unstable. Do not report them as general performance."
+}

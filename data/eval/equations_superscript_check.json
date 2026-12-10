@@ -1,0 +1,110 @@
+[
+  {
+    "truth": "t at t = 4 s",
+    "predicted": "t at t = 4 s"
+  },
+  {
+    "truth": "value of t1= t",
+    "predicted": "value of t1= t"
+  },
+  {
+    "truth": "x (t1) = 0.08 t1",
+    "predicted": "x (t1) = 0.08 t1"
+  },
+  {
+    "truth": "and x (t2) = 0.08 t2",
+    "predicted": "and x (t2) = 0.08 t2"
+  },
+  {
+    "truth": "t = 4.0 s",
+    "predicted": "t = 4.0 s"
+  },
+  {
+    "truth": "dt at t = 4.0 s. In this",
+    "predicted": "dt at t = 4.0 s. In this"
+  },
+  {
+    "truth": "b = 2.5 m s-2 and t is measured in seconds. What is its velocity at t",
+    "predicted": "b = 2.5 m s-2 and t is measured in seconds. What is its velocity at t"
+  },
+  {
+    "truth": "v = 0 m s-1 and at t",
+    "predicted": "v = 0 m s-1 and at t"
+  },
+  {
+    "truth": "The v-t curve is",
+    "predicted": "The v-t curve is"
+  },
+  {
+    "truth": "a straight line parallel to the time axis and the area under it between t = 0 and t",
+    "predicted": "a straight line parallel to the time axis and the area under it between t = 0 and t"
+  },
+  {
+    "truth": "x =",
+    "predicted": "x ="
+  },
+  {
+    "truth": "Now vo = + 20 m s-1",
+    "predicted": "Now vo = + 20 m s-1"
+  },
+  {
+    "truth": "v = 0 m s-1",
+    "predicted": "v = 0 m s-1"
+  },
+  {
+    "truth": "0 = (20)^2 + 2(-10)(y - y0)",
+    "predicted": "0 = (20)^2 + 2(-10)(y - y0)"
+  },
+  {
+    "truth": "v = vo + at",
+    "predicted": "v = vo + at"
+  },
+  {
+    "truth": "0 = 20 - 10t1",
+    "predicted": "0 = 20 - 10t1"
+  },
+  {
+    "truth": "y0 = 45 m",
+    "predicted": "y0 = 45 m"
+  },
+  {
+    "truth": "0 = 45 + (1/2) (-10) t2",
+    "predicted": "0 = 45 + (1/2) (-10) t2"
+  },
+  {
+    "truth": "we get t2 = 3 s",
+    "predicted": "we get t2 = 3 s"
+  },
+  {
+    "truth": "0 m vo = 20 m s-1",
+    "predicted": "0 m vo = 20 m s-1"
+  },
+  {
+    "truth": "0 = 25 +20 t + (1/2) (-10) t^2",
+    "predicted": "0 = 25 +20 t + (1/2) (-10) t^2"
+  },
+  {
+    "truth": "t = 5s",
+    "predicted": "t = 5s"
+  },
+  {
+    "truth": "a = - g",
+    "predicted": "a = - g"
+  },
+  {
+    "truth": "The object is released from rest at y = 0. Therefore",
+    "predicted": "The object is released from rest at y = 0. Therefore"
+  },
+  {
+    "truth": "v = 0 - g t",
+    "predicted": "v = 0 - g t"
+  },
+  {
+    "truth": "-4.9 t ^2 m v^2 = 0 - 2 g y",
+    "predicted": "-4.9 t ^2 m v^2 = 0 - 2 g y"
+  },
+  {
+    "truth": "v = v0 + at",
+    "predicted": "v = v0 + at"
+  }
+]

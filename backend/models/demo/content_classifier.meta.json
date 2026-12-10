@@ -1,0 +1,298 @@
+{
+  "model_file": "content_classifier.json",
+  "features": [
+    "char_count",
+    "word_count",
+    "line_count",
+    "digit_count",
+    "math_symbol_count",
+    "operator_count",
+    "equals_count",
+    "pipe_count",
+    "pipe_line_ratio",
+    "letter_ratio",
+    "uppercase_ratio",
+    "punctuation_count",
+    "avg_line_length",
+    "max_line_length",
+    "caption_like",
+    "graph_words",
+    "diagram_words",
+    "table_words",
+    "equation_like",
+    "short_single_line",
+    "aspect_ratio",
+    "block_area",
+    "image_count",
+    "drawing_count",
+    "line_drawing_count",
+    "image_coverage"
+  ],
+  "feature_processing": "Raw numeric features; no scaling or imputation. Missing feature values are encoded as 0.",
+  "classes": [
+    "text",
+    "equation",
+    "table",
+    "graph",
+    "diagram"
+  ],
+  "training_kind": "synthetic",
+  "synthetic_rows": true,
+  "production_ready": false,
+  "training_warning": "Trained on synthetic templates. NOT valid evidence of real-world performance.",
+  "confidence_threshold": 0.55,
+  "trained_at": "2026-10-20T07:28:42+00:00",
+  "trained_rows": 210,
+  "validation_rows": 45,
+  "test_rows": 45,
+  "class_counts": {
+    "text": 60,
+    "equation": 60,
+    "graph": 60,
+    "table": 60,
+    "diagram": 60
+  },
+  "insufficient_classes": [],
+  "missing_classes": [],
+  "missing_from_train": [],
+  "missing_from_test": [],
+  "split_strategy": "group-aware (document ids kept in one split)",
+  "feature_importance_gain": [
+    {
+      "feature": "math_symbol_count",
+      "gain": 19.0448
+    },
+    {
+      "feature": "line_count",
+      "gain": 12.7036
+    },
+    {
+      "feature": "punctuation_count",
+      "gain": 11.7897
+    },
+    {
+      "feature": "diagram_words",
+      "gain": 10.8212
+    },
+    {
+      "feature": "char_count",
+      "gain": 9.2553
+    },
+    {
+      "feature": "pipe_line_ratio",
+      "gain": 8.724
+    },
+    {
+      "feature": "word_count",
+      "gain": 5.7281
+    },
+    {
+      "feature": "uppercase_ratio",
+      "gain": 5.6452
+    },
+    {
+      "feature": "graph_words",
+      "gain": 3.7779
+    },
+    {
+      "feature": "pipe_count",
+      "gain": 3.314
+    },
+    {
+      "feature": "letter_ratio",
+      "gain": 2.2929
+    },
+    {
+      "feature": "image_coverage",
+      "gain": 1.0412
+    },
+    {
+      "feature": "digit_count",
+      "gain": 0.9106
+    },
+    {
+      "feature": "drawing_count",
+      "gain": 0.4511
+    },
+    {
+      "feature": "aspect_ratio",
+      "gain": 0.301
+    },
+    {
+      "feature": "avg_line_length",
+      "gain": 0.0229
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "text": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "equation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "table": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "graph": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "diagram": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "text",
+      "equation",
+      "table",
+      "graph",
+      "diagram"
+    ],
+    "confusion_matrix_note": "Rows are true labels and columns are predicted labels, in the listed order."
+  },
+  "baseline_metrics": {
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "text": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "equation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "table": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "graph": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "diagram": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      }
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "text",
+      "equation",
+      "table",
+      "graph",
+      "diagram"
+    ],
+    "confusion_matrix_note": "Rows are true labels and columns are predicted labels, in the listed order."
+  },
+  "comparison": {
+    "macro_f1_delta_ml_minus_baseline": 0.0,
+    "conclusion": "XGBoost and the rule baseline were within 0.02 macro F1 on this held-out set."
+  },
+  "probability_note": "XGBoost softprob scores are model scores, not calibrated probabilities.",
+  "warning": "Trained on synthetic templates. NOT valid evidence of real-world performance."
+}

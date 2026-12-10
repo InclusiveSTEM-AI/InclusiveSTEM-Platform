@@ -1,0 +1,401 @@
+source_text,content_type,document_id,synthetic,aspect_ratio,image_count,drawing_count,line_count_page,image_coverage
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,table-doc-11,true,9.644,0,0,4,0.0
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-10,true,3.985,1,24,59,0.388
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-11,true,4.109,2,17,34,0.327
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down
+Small intestine | Absorbs nutrients",table,table-doc-1,true,6.246,0,1,6,0.0
+R = V / I,equation,equation-doc-2,true,4.851,0,0,8,0.0
+The nucleus stores genetic material inside the cell. The membrane controls what enters and leaves.,text,text-doc-3,true,9.498,0,1,10,0.07
+I = V / R,equation,equation-doc-2,true,5.215,0,1,3,0.0
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-12,true,4.164,2,11,52,0.723
+F = m * a,equation,equation-doc-4,true,5.458,0,2,6,0.0
+A computer network connects computers so that they can share data and resources. This is an additional explanatory sentence for practice.,text,text-doc-11,true,18.014,1,0,4,0.043
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-4,true,2.347,1,41,34,0.384
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-2,true,3.677,1,43,99,0.386
+"Month | Rainfall (mm)
+January | 42
+February | 38
+March | 55",table,table-doc-8,true,6.188,0,4,16,0.0
+p = F / A,equation,equation-doc-5,true,6.538,0,1,0,0.0
+Force is a push or a pull. A net force changes an object's motion. This is an additional explanatory sentence for practice.,text,text-doc-6,true,19.992,0,3,8,0.01
+6CO2 + 6H2O = C6H12O6 + 6O2,equation,equation-doc-11,true,5.696,0,2,3,0.0
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-9,true,2.078,1,8,35,0.517
+Q = C * V,equation,equation-doc-4,true,8.023,0,0,4,0.0
+"Photosynthesis is the process by which green plants make food using sunlight, water and carbon dioxide. This is an additional explanatory sentence for practice.",text,text-doc-11,true,21.499,0,2,0,0.005
+"Material | Density (g/cm3)
+Water | 1.0
+Aluminium | 2.7
+Iron | 7.9",table,table-doc-1,true,5.817,0,2,14,0.0
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-5,true,3.916,2,35,36,0.774
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-12,true,3.829,1,14,58,0.316
+P = V * I,equation,equation-doc-8,true,3.759,0,1,5,0.0
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,table-doc-9,true,4.502,0,1,5,0.0
+E = m * c^2,equation,equation-doc-1,true,4.037,0,0,0,0.0
+Ohm's Law states that current through a conductor is proportional to voltage. Resistance opposes current. This is an additional explanatory sentence for practice.,text,text-doc-7,true,18.084,0,2,6,0.1
+V = I × R,equation,equation-doc-1,true,3.012,0,2,3,0.0
+R = V / I,equation,equation-doc-2,true,5.55,0,0,5,0.0
+The acceleration of an object depends on the net force and its mass. The relationship is stated below. This is an additional explanatory sentence for practice.,text,text-doc-2,true,20.245,0,0,9,0.008
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-11,true,3.328,2,17,54,0.542
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-9,true,2.665,1,17,60,0.52
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-9,true,3.078,2,26,36,0.56
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-5,true,2.343,1,22,34,0.622
+Energy can be transferred from one store to another but the total amount is conserved. This is an additional explanatory sentence for practice.,text,text-doc-3,true,21.747,0,0,6,0.073
+P = V * I,equation,equation-doc-8,true,4.856,0,1,1,0.0
+"Event | Probability
+Heads | 0.5
+Six on a die | 0.17
+Ace from cards | 0.08",table,table-doc-5,true,10.773,0,1,20,0.0
+V = I * R,equation,equation-doc-7,true,3.309,0,1,2,0.0
+V = I * R,equation,equation-doc-1,true,7.602,0,2,8,0.0
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,table-doc-1,true,13.048,0,4,2,0.0
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-7,true,2.077,2,20,43,0.718
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-12,true,2.711,2,36,83,0.86
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-3,true,2.098,2,17,47,0.239
+"Task | Handled by
+Memory | Operating system
+Storage | Operating system
+Devices | Operating system",table,table-doc-2,true,12.567,0,4,14,0.0
+Probability is a measure of how likely an event is to happen. Its value lies between zero and one. This is an additional explanatory sentence for practice.,text,text-doc-10,true,14.852,0,0,10,0.088
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-7,true,4.066,2,16,50,0.497
+Force is a push or a pull. A net force changes an object's motion. This is an additional explanatory sentence for practice.,text,text-doc-3,true,20.866,1,1,0,0.024
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,table-doc-7,true,6.717,0,2,19,0.0
+R = V / I,equation,equation-doc-8,true,3.174,0,2,5,0.0
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-11,true,4.748,1,21,58,0.648
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-5,true,3.776,1,21,77,0.823
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-6,true,3.226,2,31,50,0.9
+"Photosynthesis is the process by which green plants make food using sunlight, water and carbon dioxide.",text,text-doc-2,true,17.784,0,3,0,0.003
+A right triangle has one angle of exactly ninety degrees. The longest side is the hypotenuse. This is an additional explanatory sentence for practice.,text,text-doc-5,true,13.178,1,1,4,0.046
+6CO2 + 6H2O = C6H12O6 + 6O2,equation,equation-doc-5,true,9.817,0,2,2,0.0
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-8,true,2.292,2,14,104,0.341
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-5,true,2.674,1,16,27,0.239
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-3,true,3.576,2,42,62,0.748
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-7,true,3.181,2,35,38,0.705
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-3,true,2.404,2,40,31,0.422
+The digestive system breaks food into nutrients that the body can absorb and use.,text,text-doc-10,true,9.646,1,0,3,0.087
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-9,true,3.801,1,9,40,0.493
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-7,true,4.585,1,10,43,0.47
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-7,true,1.794,1,43,62,0.605
+"Task | Handled by
+Memory | Operating system
+Storage | Operating system
+Devices | Operating system",table,table-doc-4,true,11.658,0,4,17,0.0
+Water is formed when hydrogen reacts with oxygen. The reaction releases energy. This is an additional explanatory sentence for practice.,text,text-doc-8,true,13.77,0,3,0,0.016
+P = f / n,equation,equation-doc-5,true,7.757,0,2,5,0.0
+I = V / R,equation,equation-doc-8,true,7.46,0,1,2,0.0
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-12,true,2.272,2,14,99,0.519
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-4,true,2.137,1,17,26,0.551
+The acceleration of an object depends on the net force and its mass. The relationship is stated below. This is an additional explanatory sentence for practice.,text,text-doc-11,true,19.754,0,1,4,0.067
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-7,true,3.232,1,33,93,0.528
+P = f / n,equation,equation-doc-11,true,9.615,0,2,2,0.0
+A = π * r^2,equation,equation-doc-6,true,9.48,0,0,2,0.0
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,table-doc-12,true,4.934,0,1,11,0.0
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-6,true,2.503,1,13,37,0.259
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-8,true,3.731,1,12,27,0.646
+A sorting algorithm puts items in order. It compares items and swaps them until no more swaps are needed. This is an additional explanatory sentence for practice.,text,text-doc-12,true,9.428,0,3,3,0.078
+A variable is a named place in a program that stores a value.,text,text-doc-3,true,6.514,1,3,4,0.007
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-1,true,4.07,1,14,48,0.352
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down
+Small intestine | Absorbs nutrients",table,table-doc-9,true,7.83,0,1,8,0.0
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-4,true,2.7,2,14,45,0.263
+a^2 + b^2 = c^2,equation,equation-doc-3,true,5.298,0,0,4,0.0
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-2,true,2.865,2,9,47,0.248
+A = π * r^2,equation,equation-doc-12,true,3.055,0,2,4,0.0
+"Type | Coverage
+LAN | A building
+MAN | A city
+WAN | A large area",table,table-doc-12,true,13.5,0,3,18,0.0
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-11,true,4.549,2,11,45,0.728
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-2,true,2.527,2,42,73,0.532
+2H2 + O2 = 2H2O,equation,equation-doc-12,true,6.819,0,1,8,0.0
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-2,true,2.47,2,22,56,0.458
+"Task | Handled by
+Memory | Operating system
+Storage | Operating system
+Devices | Operating system",table,table-doc-12,true,10.427,0,1,16,0.0
+The digestive system breaks food into nutrients that the body can absorb and use. This is an additional explanatory sentence for practice.,text,text-doc-4,true,18.809,0,1,3,0.019
+v = d / t,equation,equation-doc-3,true,4.471,0,0,1,0.0
+Probability is a measure of how likely an event is to happen. Its value lies between zero and one. This is an additional explanatory sentence for practice.,text,text-doc-1,true,18.92,0,0,1,0.066
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-12,true,4.907,2,19,44,0.383
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-6,true,3.436,2,13,21,0.339
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-10,true,2.075,2,26,106,0.414
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,table-doc-1,true,10.232,0,0,11,0.0
+Ohm's Law states that current through a conductor is proportional to voltage. Resistance opposes current. This is an additional explanatory sentence for practice.,text,text-doc-10,true,17.145,1,1,3,0.03
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-10,true,1.746,1,40,46,0.716
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-5,true,2.546,1,19,34,0.387
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,table-doc-3,true,6.592,0,1,10,0.0
+The operating system manages hardware and lets application programs run. This is an additional explanatory sentence for practice.,text,text-doc-7,true,16.434,0,0,3,0.017
+"Material | Density (g/cm3)
+Water | 1.0
+Aluminium | 2.7
+Iron | 7.9",table,table-doc-9,true,8.65,0,3,8,0.0
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-2,true,1.83,2,45,89,0.848
+"Trial | Voltage (V) | Current (A)
+1 | 2.0 | 0.21
+2 | 4.0 | 0.39
+3 | 6.0 | 0.62",table,table-doc-10,true,4.27,0,3,20,0.0
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-10,true,3.866,2,43,39,0.358
+F = m * a,equation,equation-doc-10,true,6.926,0,0,1,0.0
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-4,true,2.061,1,15,26,0.46
+"Type | Coverage
+LAN | A building
+MAN | A city
+WAN | A large area",table,table-doc-4,true,5.273,0,3,14,0.0
+"Event | Probability
+Heads | 0.5
+Six on a die | 0.17
+Ace from cards | 0.08",table,table-doc-1,true,8.267,0,4,16,0.0
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-1,true,3.584,2,29,29,0.714
+y = m * x + b,equation,equation-doc-10,true,7.243,0,2,1,0.0
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-5,true,2.604,2,31,106,0.877
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-12,true,3.873,2,21,78,0.693
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-6,true,4.641,2,8,51,0.721
+A right triangle has one angle of exactly ninety degrees. The longest side is the hypotenuse.,text,text-doc-11,true,12.082,1,2,2,0.037
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-5,true,4.258,1,8,54,0.356
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-10,true,3.42,2,21,53,0.382
+Energy can be transferred from one store to another but the total amount is conserved.,text,text-doc-9,true,16.058,1,1,1,0.005
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-8,true,3.313,1,21,38,0.532
+"Material | Density (g/cm3)
+Water | 1.0
+Aluminium | 2.7
+Iron | 7.9",table,table-doc-7,true,12.927,0,0,15,0.0
+I = V / R,equation,equation-doc-2,true,3.166,0,0,6,0.0
+The acceleration of an object depends on the net force and its mass. The relationship is stated below. This is an additional explanatory sentence for practice.,text,text-doc-8,true,19.778,0,1,10,0.042
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-8,true,2.937,2,13,109,0.537
+The nucleus stores genetic material inside the cell. The membrane controls what enters and leaves. This is an additional explanatory sentence for practice.,text,text-doc-12,true,13.629,0,0,8,0.008
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-8,true,2.184,2,42,56,0.574
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-3,true,2.653,2,41,57,0.7
+"Type | Coverage
+LAN | A building
+MAN | A city
+WAN | A large area",table,table-doc-8,true,10.689,0,3,7,0.0
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-12,true,3.907,2,12,45,0.297
+V = I × R,equation,equation-doc-7,true,9.833,0,0,6,0.0
+The digestive system breaks food into nutrients that the body can absorb and use. This is an additional explanatory sentence for practice.,text,text-doc-1,true,19.928,1,1,2,0.037
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,table-doc-7,true,7.039,0,1,15,0.0
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-1,true,3.565,2,23,47,0.44
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-11,true,3.759,1,32,32,0.476
+V = I * R,equation,equation-doc-1,true,5.136,0,0,3,0.0
+"Trial | Voltage (V) | Current (A)
+1 | 2.0 | 0.21
+2 | 4.0 | 0.39
+3 | 6.0 | 0.62",table,table-doc-6,true,7.009,0,4,2,0.0
+v = d / t,equation,equation-doc-9,true,9.155,0,1,4,0.0
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-2,true,2.043,2,27,71,0.36
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down
+Small intestine | Absorbs nutrients",table,table-doc-7,true,8.856,0,3,12,0.0
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-3,true,3.159,1,43,29,0.376
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-10,true,3.249,1,24,42,0.448
+A right triangle has one angle of exactly ninety degrees. The longest side is the hypotenuse. This is an additional explanatory sentence for practice.,text,text-doc-2,true,8.585,0,2,7,0.002
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,table-doc-11,true,6.838,0,4,12,0.0
+"Month | Rainfall (mm)
+January | 42
+February | 38
+March | 55",table,table-doc-6,true,4.775,0,2,9,0.0
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-1,true,1.829,2,32,78,0.405
+P = V * I,equation,equation-doc-2,true,5.158,0,0,5,0.0
+"Trial | Voltage (V) | Current (A)
+1 | 2.0 | 0.21
+2 | 4.0 | 0.39
+3 | 6.0 | 0.62",table,table-doc-12,true,6.068,0,3,14,0.0
+A = π * r^2,equation,equation-doc-12,true,4.783,0,2,6,0.0
+Q = C * V,equation,equation-doc-10,true,4.868,0,2,1,0.0
+"Voltage (V) | Current (A) | Resistance (ohm)
+2 | 0.2 | 10
+4 | 0.4 | 10
+6 | 0.6 | 10",table,table-doc-5,true,11.475,0,4,9,0.0
+"Month | Rainfall (mm)
+January | 42
+February | 38
+March | 55",table,table-doc-2,true,7.274,0,3,12,0.0
+"Figure 6: Diagram of the human digestive system. Labels: mouth, food pipe, stomach, small intestine, large intestine",diagram,diagram-doc-6,true,2.881,1,26,39,0.577
+"Figure 5: Line graph of Temperature vs Time. x-axis: Time (s); y-axis: Temperature (C); data: (0,20),(5,30),(10,40)",graph,graph-doc-1,true,3.981,1,15,29,0.504
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-9,true,4.847,1,15,25,0.507
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-5,true,3.933,1,22,64,0.631
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-6,true,2.498,2,17,46,0.268
+A sorting algorithm puts items in order. It compares items and swaps them until no more swaps are needed. This is an additional explanatory sentence for practice.,text,text-doc-9,true,7.016,1,3,8,0.025
+A hypothesis is a testable explanation. An experiment produces evidence that can support or reject it. This is an additional explanatory sentence for practice.,text,text-doc-7,true,9.509,0,3,1,0.076
+"Type | Coverage
+LAN | A building
+MAN | A city
+WAN | A large area",table,table-doc-2,true,4.244,0,1,17,0.0
+"Trial | Voltage (V) | Current (A)
+1 | 2.0 | 0.21
+2 | 4.0 | 0.39
+3 | 6.0 | 0.62",table,table-doc-2,true,12.972,0,3,16,0.0
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-3,true,3.083,2,8,52,0.27
+"Month | Rainfall (mm)
+January | 42
+February | 38
+March | 55",table,table-doc-10,true,9.112,0,1,4,0.0
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down
+Small intestine | Absorbs nutrients",table,table-doc-3,true,8.024,0,2,19,0.0
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down
+Small intestine | Absorbs nutrients",table,table-doc-11,true,13.879,0,4,12,0.0
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-8,true,2.679,2,26,107,0.338
+A computer network connects computers so that they can share data and resources.,text,text-doc-8,true,14.58,1,0,8,0.029
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-9,true,1.52,1,43,61,0.765
+"Task | Handled by
+Memory | Operating system
+Storage | Operating system
+Devices | Operating system",table,table-doc-6,true,7.997,0,1,2,0.0
+y = m * x + b,equation,equation-doc-4,true,5.476,0,2,6,0.0
+"Type | Coverage
+LAN | A building
+MAN | A city
+WAN | A large area",table,table-doc-10,true,4.642,0,3,12,0.0
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-7,true,2.257,2,23,53,0.617
+Force is a push or a pull. A net force changes an object's motion.,text,text-doc-12,true,9.352,1,0,9,0.063
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-8,true,2.595,1,11,37,0.668
+E = m * c^2,equation,equation-doc-7,true,3.513,0,0,8,0.0
+"Material | Density (g/cm3)
+Water | 1.0
+Aluminium | 2.7
+Iron | 7.9",table,table-doc-5,true,10.267,0,2,16,0.0
+"Trial | Voltage (V) | Current (A)
+1 | 2.0 | 0.21
+2 | 4.0 | 0.39
+3 | 6.0 | 0.62",table,table-doc-4,true,8.144,0,4,8,0.0
+The operating system manages hardware and lets application programs run. This is an additional explanatory sentence for practice.,text,text-doc-4,true,15.078,0,0,7,0.082
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-2,true,2.246,1,9,40,0.323
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,table-doc-8,true,4.806,0,1,9,0.0
+E = m * c^2,equation,equation-doc-7,true,4.25,0,1,0,0.0
+"Event | Probability
+Heads | 0.5
+Six on a die | 0.17
+Ace from cards | 0.08",table,table-doc-3,true,10.113,0,0,16,0.0
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,table-doc-10,true,8.565,0,3,18,0.0
+"Photosynthesis is the process by which green plants make food using sunlight, water and carbon dioxide. This is an additional explanatory sentence for practice.",text,text-doc-5,true,20.155,1,1,4,0.014
+A variable is a named place in a program that stores a value. This is an additional explanatory sentence for practice.,text,text-doc-6,true,14.797,1,3,3,0.093
+"Event | Probability
+Heads | 0.5
+Six on a die | 0.17
+Ace from cards | 0.08",table,table-doc-11,true,9.426,0,3,3,0.0
+"Task | Handled by
+Memory | Operating system
+Storage | Operating system
+Devices | Operating system",table,table-doc-8,true,11.858,0,4,12,0.0
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-1,true,3.205,1,22,47,0.347
+Water is formed when hydrogen reacts with oxygen. The reaction releases energy.,text,text-doc-2,true,21.832,0,2,0,0.023
+s = u * t + 0.5 * a * t^2,equation,equation-doc-6,true,3.646,0,1,4,0.0
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-1,true,2.131,1,37,90,0.795
+The acceleration of an object depends on the net force and its mass. The relationship is stated below.,text,text-doc-5,true,8.555,1,2,4,0.016
+n = m / M,equation,equation-doc-9,true,8.477,0,1,3,0.0
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-4,true,3.913,2,18,81,0.36
+6CO2 + 6H2O = C6H12O6 + 6O2,equation,equation-doc-11,true,7.282,0,2,8,0.0
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-9,true,3.56,2,38,39,0.384
+A hypothesis is a testable explanation. An experiment produces evidence that can support or reject it.,text,text-doc-4,true,12.712,1,2,0,0.076
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-4,true,2.873,2,40,87,0.373
+Probability is a measure of how likely an event is to happen. Its value lies between zero and one.,text,text-doc-7,true,11.744,1,2,0,0.073
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-11,true,2.127,1,18,105,0.688
+Water is formed when hydrogen reacts with oxygen. The reaction releases energy. This is an additional explanatory sentence for practice.,text,text-doc-5,true,21.648,0,1,10,0.048
+A variable is a named place in a program that stores a value. This is an additional explanatory sentence for practice.,text,text-doc-9,true,6.034,1,2,7,0.029
+n = m / M,equation,equation-doc-3,true,4.088,0,1,3,0.0
+"Material | Density (g/cm3)
+Water | 1.0
+Aluminium | 2.7
+Iron | 7.9",table,table-doc-3,true,8.77,0,2,11,0.0
+A hypothesis is a testable explanation. An experiment produces evidence that can support or reject it. This is an additional explanatory sentence for practice.,text,text-doc-10,true,7.136,0,1,1,0.091
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-10,true,2.191,2,33,89,0.46
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-6,true,1.535,1,41,72,0.704
+Ohm's Law states that current through a conductor is proportional to voltage. Resistance opposes current.,text,text-doc-1,true,16.231,0,2,3,0.022
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-11,true,3.718,1,36,83,0.523
+"Figure 8: Diagram of operating system layers. Labels: hardware, operating system, applications",diagram,diagram-doc-12,true,2.437,1,27,92,0.547
+A computer network connects computers so that they can share data and resources. This is an additional explanatory sentence for practice.,text,text-doc-2,true,11.669,1,3,0,0.067
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-1,true,4.01,1,18,44,0.582
+p = F / A,equation,equation-doc-11,true,5.678,0,0,7,0.0
+y = m * x + b,equation,equation-doc-10,true,4.104,0,2,4,0.0
+"Figure 1: Circuit diagram of a battery and resistor. Labels: battery, resistor, ammeter",diagram,diagram-doc-9,true,1.862,1,44,42,0.818
+2H2 + O2 = 2H2O,equation,equation-doc-6,true,6.208,0,2,1,0.0
+"Figure 1: Graph of Current vs Voltage. x-axis: Voltage (V); y-axis: Current (A); data: (2,0.2),(4,0.4),(6,0.6)",graph,graph-doc-1,true,3.013,2,16,44,0.339
+F = m * a,equation,equation-doc-4,true,4.859,0,0,4,0.0
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,table-doc-6,true,8.882,0,2,15,0.0
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-10,true,4.289,1,23,51,0.558
+"Figure 5: Diagram of a flowchart. Labels: start, compare, found, end",diagram,diagram-doc-1,true,3.674,1,36,54,0.814
+The nucleus stores genetic material inside the cell. The membrane controls what enters and leaves. This is an additional explanatory sentence for practice.,text,text-doc-6,true,17.92,1,3,9,0.04
+a^2 + b^2 = c^2,equation,equation-doc-3,true,7.688,0,1,3,0.0
+"Event | Probability
+Heads | 0.5
+Six on a die | 0.17
+Ace from cards | 0.08",table,table-doc-9,true,12.405,0,1,19,0.0
+"Figure 4: Diagram of a leaf during photosynthesis. Labels: sunlight, carbon dioxide, water, glucose, oxygen",diagram,diagram-doc-4,true,3.747,2,30,94,0.395
+The nucleus stores genetic material inside the cell. The membrane controls what enters and leaves. This is an additional explanatory sentence for practice.,text,text-doc-9,true,7.024,0,1,9,0.022
+V = I × R,equation,equation-doc-1,true,9.522,0,0,2,0.0
+s = u * t + 0.5 * a * t^2,equation,equation-doc-12,true,4.557,0,1,5,0.0
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-2,true,1.503,2,38,31,0.413
+The operating system manages hardware and lets application programs run.,text,text-doc-1,true,14.546,0,1,7,0.038
+A sorting algorithm puts items in order. It compares items and swaps them until no more swaps are needed.,text,text-doc-6,true,21.315,1,0,1,0.038
+"Figure 3: Plot of Probability vs Favourable Outcomes. x-axis: Favourable outcomes; y-axis: Probability; data: (1,0.17),(2,0.33),(3,0.5)",graph,graph-doc-3,true,2.206,1,8,33,0.31
+"Figure 6: Scatter chart of Speed vs Time. x-axis: Time (s); y-axis: Speed (m/s); data: (1,3),(2,6),(3,9)",graph,graph-doc-2,true,4.193,2,18,33,0.657
+"Figure 7: Bar chart of Oxygen Released vs Sunlight. x-axis: Sunlight (hours); y-axis: Oxygen (units); data: (2,4),(4,8),(6,12)",graph,graph-doc-3,true,2.26,2,15,47,0.513
+P = f / n,equation,equation-doc-5,true,6.201,0,0,0,0.0
+"Figure 4: Graph of Force vs Extension. x-axis: Extension (cm); y-axis: Force (N); data: (1,2),(2,4),(3,6)",graph,graph-doc-8,true,4.072,2,22,19,0.251
+Energy can be transferred from one store to another but the total amount is conserved. This is an additional explanatory sentence for practice.,text,text-doc-12,true,13.26,1,1,8,0.091
+"Matrix | Size
+Row matrix | 1 by n
+Column matrix | n by 1
+Square matrix | n by n",table,table-doc-5,true,11.183,0,3,17,0.0
+"Figure 3: Diagram of an animal cell. Labels: nucleus, membrane, mitochondria",diagram,diagram-doc-11,true,1.506,2,43,44,0.568
+"Figure 2: Diagram of a right triangle. Labels: side a, side b, hypotenuse c",diagram,diagram-doc-6,true,3.925,1,42,58,0.503
+"Photosynthesis is the process by which green plants make food using sunlight, water and carbon dioxide. This is an additional explanatory sentence for practice.",text,text-doc-8,true,16.398,1,3,1,0.025
+A hypothesis is a testable explanation. An experiment produces evidence that can support or reject it. This is an additional explanatory sentence for practice.,text,text-doc-1,true,8.973,0,1,6,0.012
+a^2 + b^2 = c^2,equation,equation-doc-9,true,8.189,0,2,6,0.0
+"Requirement | Source
+Sunlight | The Sun
+Water | The soil
+Carbon dioxide | The air",table,table-doc-2,true,9.071,0,3,12,0.0
+Ohm's Law states that current through a conductor is proportional to voltage. Resistance opposes current. This is an additional explanatory sentence for practice.,text,text-doc-4,true,20.61,1,1,10,0.05
+2H2 + O2 = 2H2O,equation,equation-doc-6,true,9.575,0,0,4,0.0
+"Figure 8: Graph of Resistance vs Length. x-axis: Length (m); y-axis: Resistance (ohm); data: (1,5),(2,10),(3,15)",graph,graph-doc-4,true,4.005,2,8,49,0.668
+"Figure 7: Diagram of a simple network. Labels: server, switch, computer, printer",diagram,diagram-doc-7,true,3.633,1,27,73,0.643
+"Month | Rainfall (mm)
+January | 42
+February | 38
+March | 55",table,table-doc-4,true,11.535,0,3,19,0.0
+v = d / t,equation,equation-doc-9,true,8.1,0,1,6,0.0
+"Figure 2: Graph of Plant Height vs Days. x-axis: Days; y-axis: Height (cm); data: (1,2),(5,6),(10,12)",graph,graph-doc-2,true,3.769,2,11,30,0.363

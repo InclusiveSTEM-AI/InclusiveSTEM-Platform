@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "group": "classification",
+      "metric": "accuracy",
+      "value": 0.8455,
+      "n": 110,
+      "dataset": "classification.json",
+      "notes": ""
+    },
+    {
+      "group": "classification",
+      "metric": "macro_precision",
+      "value": 0.9148,
+      "n": 110,
+      "dataset": "classification.json",
+      "notes": ""
+    },
+    {
+      "group": "classification",
+      "metric": "macro_recall",
+      "value": 0.9114,
+      "n": 110,
+      "dataset": "classification.json",
+      "notes": ""
+    },
+    {
+      "group": "classification",
+      "metric": "macro_f1",
+      "value": 0.9126,
+      "n": 110,
+      "dataset": "classification.json",
+      "notes": ""
+    }
+  ]
+}

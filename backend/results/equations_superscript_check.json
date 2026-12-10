@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "group": "equations",
+      "metric": "recognition_accuracy",
+      "value": 1.0,
+      "n": 27,
+      "dataset": "equations_superscript_check.json",
+      "notes": "exact match after normalisation"
+    },
+    {
+      "group": "equations",
+      "metric": "symbolic_correctness",
+      "value": 0.7037,
+      "n": 27,
+      "dataset": "equations_superscript_check.json",
+      "notes": "SymPy equivalence of solutions"
+    },
+    {
+      "group": "equations",
+      "metric": "parse_success_rate",
+      "value": 0.7037,
+      "n": 27,
+      "dataset": "equations_superscript_check.json",
+      "notes": ""
+    }
+  ]
+}

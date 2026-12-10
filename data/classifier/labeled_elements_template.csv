@@ -1,0 +1,8 @@
+source_text,content_type,document_id,synthetic,aspect_ratio,block_area,image_count,drawing_count,line_drawing_count,image_coverage
+"Photosynthesis is the process by which green plants convert light energy into chemical energy stored as glucose.",text,my_document_001,,0.77,1200,0,0,0,0.02
+"E = m c^2",equation,my_document_001,,0.77,1200,0,0,0,0.02
+"Organ | Main function
+Mouth | Chews food
+Stomach | Breaks food down with acid",table,my_document_002,,0.77,1200,0,0,0,0.02
+"Figure 1. Temperature of water versus time for three heating rates.",graph,my_document_002,,0.77,1200,1,0,0,0.31
+"Diagram of the human digestive system showing oesophagus, stomach and intestines.",diagram,my_document_003,,0.77,1200,0,3,2,0.04

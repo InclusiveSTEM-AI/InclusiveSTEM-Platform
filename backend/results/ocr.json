@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "group": "ocr",
+      "metric": "character_accuracy",
+      "value": 0.9344,
+      "n": 1,
+      "dataset": "ocr_scanned_ohms.json",
+      "notes": "engine=tesseract; 1 - mean CER"
+    },
+    {
+      "group": "ocr",
+      "metric": "word_accuracy",
+      "value": 0.7857,
+      "n": 1,
+      "dataset": "ocr_scanned_ohms.json",
+      "notes": "engine=tesseract; 1 - mean WER"
+    }
+  ]
+}

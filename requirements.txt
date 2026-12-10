@@ -1,0 +1,18 @@
+# InclusiveSTEM AI — backend dependencies (tested with Python 3.11-3.13).
+# Core: everything the application and its tests need. No model downloads, no API keys.
+fastapi==0.115.0
+uvicorn==0.30.6
+python-multipart==0.0.9
+pymupdf>=1.24.10,<2
+sqlalchemy>=2.0,<3
+pyjwt>=2.8,<3
+sympy>=1.12,<2
+numpy>=1.26,<3
+pandas>=2.1,<4
+pillow>=10
+scikit-learn>=1.5,<2
+pytesseract>=0.3.10        # OCR via the Tesseract program (install it separately: see docs/setup.md)
+psutil>=5.9                # tools/check_hardware.py
+pytest==8.3.2
+httpx==0.27.2
+xgboost>=2.1,<4            # optional content classifier training; the rule-based classifier works without it

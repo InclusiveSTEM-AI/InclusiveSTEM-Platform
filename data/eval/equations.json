@@ -1,0 +1,62 @@
+[
+  {
+    "truth": "x(t1) = 0.08*t1",
+    "predicted": "corresponding values of x, i.e. x (t1) = 0.08 t1"
+  },
+  {
+    "truth": "x(t2) = 0.08*t2",
+    "predicted": "and x (t2) = 0.08 t2"
+  },
+  {
+    "truth": "0 = (20)^2 + 2*(-10)*(y-y0)",
+    "predicted": "0 = (20)^2 + 2*(-10)(y-y0)"
+  },
+  {
+    "truth": "v = v0 + a*t",
+    "predicted": "v = v0 + at"
+  },
+  {
+    "truth": "0 = 20 - 10*t1",
+    "predicted": "0 = 20 - 10*t1"
+  },
+  {
+    "truth": "0 = 45 + (1/2)*(-10)*t2",
+    "predicted": "0 = 45 + (1/2)(-10)t2"
+  },
+  {
+    "truth": "0 = 25 + 20*t + (1/2)*(-10)*t^2",
+    "predicted": "0 = 25 + 20t + (1/2)(-10)t2"
+  },
+  {
+    "truth": "v = -g*t",
+    "predicted": "v = 0 - gt"
+  },
+  {
+    "truth": "v = -9.8*t",
+    "predicted": "-9.8 t"
+  },
+  {
+    "truth": "y = -(1/2)*g*t^2",
+    "predicted": "y = 0 - (1/2) g t2 = -4.9 t2"
+  },
+  {
+    "truth": "v^2 = -2*g*y",
+    "predicted": "v2 = 0 - 2 g y = -19.6 y"
+  },
+  {
+    "truth": "tau = m*B",
+    "predicted": "tau = m x B"
+  },
+  {
+    "truth": "tau = m*B*sin(theta)",
+    "predicted": "tau = mB sin(theta)"
+  },
+  {
+    "truth": "B = mu_r*mu_0*H",
+    "predicted": "B = mu_r mu_0 H"
+  },
+  {
+    "truth": "M = (B-mu_0*H)/mu_0",
+    "predicted": "M = (B-mu0 H)/mu0"
+  }
+]
