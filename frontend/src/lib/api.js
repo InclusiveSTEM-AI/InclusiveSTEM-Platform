@@ -1,5 +1,5 @@
 // API client. The access token lives in sessionStorage (or localStorage when the user ticks "keep me signed in").
-export const API = import.meta.env.VITE_API || 'http://localhost:8000'
+export const API = import.meta.env.VITE_API || 'https://inclusivestem-ai.onrender.com'
 const KEY = 'inclusivestem.token'
 let onUnauthorized = () => {}
 export const setUnauthorizedHandler = fn => { onUnauthorized = fn }
